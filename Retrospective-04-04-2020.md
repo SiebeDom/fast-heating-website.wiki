@@ -27,9 +27,9 @@ Danny:
     + Premies en subidies
     + Viessmann
     + ...
++ Inspiratie halen op de site van Viessmann en andere verwarmingsspecialisten/loodgieters
++ Informeren domein naam 
 
-Inspiratie halen op de site van Viessmann en andere verwarmingsspecialisten/loodgieters
-Informeren domein naam 
 Volgende bespreking 11/04 om 10:00u.
 Bel of mail me gerust als je vragen hebt.
 
