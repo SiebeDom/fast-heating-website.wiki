@@ -1,5 +1,6 @@
 Handige links GIT:
 Gitflow commando's: https://jeffkreeftmeijer.com/git-flow/
+https://stackoverflow.com/questions/5195859/how-do-you-push-a-tag-to-a-remote-repository-using-git
 
 Wishlist:
 * https://fontawesome.com/
